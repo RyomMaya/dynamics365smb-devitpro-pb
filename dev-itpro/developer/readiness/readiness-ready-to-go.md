@@ -2,7 +2,7 @@
 title: Resources for partners
 description: Resources for partners contain a set of resources, services, and tools to support Microsoft Dynamics 365 Business Central.
 author: jswymer
-ms.date: 08/15/2026
+ms.date: 11/30/2026
 ms.reviewer: solsen
 ms.topic: article
 ms.author: jswymer
